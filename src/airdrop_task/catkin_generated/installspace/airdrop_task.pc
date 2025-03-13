@@ -1,0 +1,8 @@
+prefix=/home/vivek/uav_ws/install
+
+Name: airdrop_task
+Description: Description of airdrop_task
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
